@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #c5f82aff;
+  --white: #fff;
+  --grey-700: #333333ff;
+  --grey-800: #1f1f1fff;
+  --grey-900: #141414ff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--grey-900);
+  color: var(--white);
+}
+
+main {
+  margin: 3rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  background-color: var(--grey-800);
+  margin-top: 2rem;
+  padding: 3rem 2rem;
+  border-radius: 10px;
+}
+
+.card img {
+  border-radius: 50%;
+  width: 6rem;
+}
+
+.title p {
+  color: var(--green);
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  padding: 0.3rem 0 0 0;
+}
+
+span {
+  color: #ffffffe1;
+  font-size: 14px;
+}
+
+.nav-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.nav-card a {
+  text-decoration: none;
+  color: var(--white);
+  background-color: var(--grey-700);
+  width: 18rem;
+  text-align: center;
+  padding: 0.7rem 0;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nav-card a:hover {
+  background-color: var(--green);
+  color: var(--grey-900);
+  transition: 0.5s;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: #3e52a3;
+}
